@@ -118,5 +118,3 @@ export default async (req) => {
 
   return Response.json({ output: text });
 };
-
-export const config = { path: '/.netlify/functions/ai' };
